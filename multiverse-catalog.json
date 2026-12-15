@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T04:17:25.380Z",
+  "worlds": [
+    {
+      "id": "RE_ANDERSON",
+      "label": {
+        "es": "Resident Evil (Paul W.S. Anderson)",
+        "en": "Resident Evil (Paul W.S. Anderson)"
+      }
+    },
+    {
+      "id": "RE_ANIMATED_CANON",
+      "label": {
+        "es": "Resident Evil (Animado / Canon Videojuegos)",
+        "en": "Resident Evil (Animated / Game Canon)"
+      }
+    },
+    {
+      "id": "RE_SHORTS",
+      "label": {
+        "es": "Resident Evil (Cortos y Especiales Animados)",
+        "en": "Resident Evil (Shorts and Animated Specials)"
+      }
+    },
+    {
+      "id": "RE_REBOOT_2021",
+      "label": {
+        "es": "Resident Evil (Reboot 2021)",
+        "en": "Resident Evil (2021 Reboot)"
+      }
+    },
+    {
+      "id": "RE_LIVE_ACTION_SERIES",
+      "label": {
+        "es": "Resident Evil (Serie Live-Action)",
+        "en": "Resident Evil (Live-Action Series)"
+      }
+    },
+    {
+      "id": "RE_REBOOT_2026",
+      "label": {
+        "es": "Resident Evil (Reboot 2026)",
+        "en": "Resident Evil (2026 Reboot)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "RE_ANDERSON",
+      "simklId": "55060",
+      "title": "Resident Evil",
+      "type": "MOVIE",
+      "year": 2002,
+      "poster": "21/21424317df4c9eb163"
+    },
+    {
+      "world": "RE_ANDERSON",
+      "simklId": "55062",
+      "title": "Resident Evil: Apocalypse",
+      "type": "MOVIE",
+      "year": 2004,
+      "poster": "13/133174630986bf7713"
+    },
+    {
+      "world": "RE_ANDERSON",
+      "simklId": "60780",
+      "title": "Resident Evil: Extinction",
+      "type": "MOVIE",
+      "year": 2007,
+      "poster": "21/21424329296ca737aa"
+    },
+    {
+      "world": "RE_ANDERSON",
+      "simklId": "476258",
+      "title": "Resident Evil: Afterlife",
+      "type": "MOVIE",
+      "year": 2010,
+      "poster": "10/100253225156486352"
+    },
+    {
+      "world": "RE_ANDERSON",
+      "simklId": "154650",
+      "title": "Resident Evil: Retribution",
+      "type": "MOVIE",
+      "year": 2012,
+      "poster": "21/21424379390ef19bc1"
+    },
+    {
+      "world": "RE_ANDERSON",
+      "simklId": "266948",
+      "title": "Resident Evil: The Final Chapter",
+      "type": "MOVIE",
+      "year": 2016,
+      "poster": "21/2142437355098ec14f"
+    },
+    {
+      "world": "RE_ANIMATED_CANON",
+      "simklId": "41253",
+      "title": "Resident Evil: Degeneration",
+      "type": "ANIME",
+      "year": 2008,
+      "poster": "10/10142068ce5b8c2c1f"
+    },
+    {
+      "world": "RE_ANIMATED_CANON",
+      "simklId": "37588",
+      "title": "Resident Evil: Damnation",
+      "type": "ANIME",
+      "year": 2012,
+      "poster": "15/15179183122d838cf2"
+    },
+    {
+      "world": "RE_ANIMATED_CANON",
+      "simklId": "530346",
+      "title": "Resident Evil: Vendetta",
+      "type": "ANIME",
+      "year": 2017,
+      "poster": "14/14256573bdc31a7d1a"
+    },
+    {
+      "world": "RE_ANIMATED_CANON",
+      "simklId": "1442291",
+      "title": "Resident Evil: Infinite Darkness",
+      "type": "ANIME",
+      "year": 2021,
+      "poster": "11/11438896ce6abc6a46"
+    },
+    {
+      "world": "RE_ANIMATED_CANON",
+      "simklId": "2092007",
+      "title": "Resident Evil: Death Island",
+      "type": "MOVIE",
+      "year": 2023,
+      "poster": "14/1414554905b0aa20e5"
+    },
+    {
+      "world": "RE_SHORTS",
+      "simklId": "37407",
+      "title": "Biohazard 4D-Executer",
+      "type": "ANIME",
+      "year": 2000,
+      "poster": "20/2056425792d260a68c"
+    },
+    {
+      "world": "RE_REBOOT_2021",
+      "simklId": "691132",
+      "title": "Resident Evil: Welcome to Raccoon City",
+      "type": "MOVIE",
+      "year": 2021,
+      "poster": "11/119330621c70a14d50"
+    },
+    {
+      "world": "RE_LIVE_ACTION_SERIES",
+      "simklId": "1419618",
+      "title": "Resident Evil",
+      "type": "SHOW",
+      "year": 2022,
+      "poster": "12/127789496083c8a40e"
+    },
+    {
+      "world": "RE_REBOOT_2026",
+      "simklId": "2695349",
+      "title": "Resident Evil",
+      "type": "MOVIE",
+      "year": 2026,
+      "poster": "20/20603903d9eed08f26"
+    }
+  ]
+}
