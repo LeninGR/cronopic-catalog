@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T17:12:37.843Z",
+  "saga": {
+    "id": "HELLRAISER",
+    "label": {
+      "es": "Hellraiser",
+      "en": "Hellraiser"
+    }
+  },
+  "worlds": [
+    {
+      "id": "HELLRAISER_ORIGINAL",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Hellraiser (Saga Original)",
+        "en": "Hellraiser (Original Saga)"
+      }
+    },
+    {
+      "id": "HELLRAISER_KIRSTY",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Hellraiser (Saga Original / Regreso Kirsty)",
+        "en": "Hellraiser (Original Saga / Kirsty Returns)"
+      }
+    },
+    {
+      "id": "HELLRAISER_STANDALONE",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Hellraiser (Secuelas Independientes)",
+        "en": "Hellraiser (Standalone Sequels)"
+      }
+    },
+    {
+      "id": "HELLRAISER_REBOOT",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Hellraiser (Reboot)",
+        "en": "Hellraiser (Reboot)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "HELLRAISER_ORIGINAL",
+      "simklId": "61768",
+      "title": "Hellraiser",
+      "type": "MOVIE",
+      "year": 1987,
+      "poster": "64/6474042dce68e767b"
+    },
+    {
+      "world": "HELLRAISER_ORIGINAL",
+      "simklId": "61868",
+      "title": "Hellbound: Hellraiser II",
+      "type": "MOVIE",
+      "year": 1988,
+      "poster": "73/7348062a30c55e5b7"
+    },
+    {
+      "world": "HELLRAISER_ORIGINAL",
+      "simklId": "66026",
+      "title": "Hellraiser III: Hell on Earth",
+      "type": "MOVIE",
+      "year": 1992,
+      "poster": "10/109122722a22ede6e9"
+    },
+    {
+      "world": "HELLRAISER_ORIGINAL",
+      "simklId": "61450",
+      "title": "Hellraiser: Bloodline",
+      "type": "MOVIE",
+      "year": 1996,
+      "poster": "10/10914132c61b100d18"
+    },
+    {
+      "world": "HELLRAISER_KIRSTY",
+      "simklId": "65484",
+      "title": "Hellraiser: Hellseeker",
+      "type": "MOVIE",
+      "year": 2002,
+      "poster": "13/13506953c2bdd75bd5"
+    },
+    {
+      "world": "HELLRAISER_STANDALONE",
+      "simklId": "67390",
+      "title": "Hellraiser: Inferno",
+      "type": "MOVIE",
+      "year": 2000,
+      "poster": "20/20121749c67ea92cf3"
+    },
+    {
+      "world": "HELLRAISER_STANDALONE",
+      "simklId": "73738",
+      "title": "Hellraiser: Deader",
+      "type": "MOVIE",
+      "year": 2005,
+      "poster": "13/13008703fd30d73b90"
+    },
+    {
+      "world": "HELLRAISER_STANDALONE",
+      "simklId": "67546",
+      "title": "Hellraiser: Hellworld",
+      "type": "MOVIE",
+      "year": 2005,
+      "poster": "98/98032169ad5e44eab"
+    },
+    {
+      "world": "HELLRAISER_STANDALONE",
+      "simklId": "152902",
+      "title": "Hellraiser: Revelations",
+      "type": "MOVIE",
+      "year": 2011,
+      "poster": "20/2012175944e18917a9"
+    },
+    {
+      "world": "HELLRAISER_STANDALONE",
+      "simklId": "664990",
+      "title": "Hellraiser: Judgment",
+      "type": "MOVIE",
+      "year": 2018,
+      "poster": "67/67910463f33f9ff89"
+    },
+    {
+      "world": "HELLRAISER_REBOOT",
+      "simklId": "493336",
+      "title": "Hellraiser",
+      "type": "MOVIE",
+      "year": 2022,
+      "poster": "13/13010671b799f1260c"
+    }
+  ]
+}

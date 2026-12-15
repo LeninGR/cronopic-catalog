@@ -16,6 +16,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `blade-runner-catalog.json` — the **Blade Runner** saga: a single universe (`worlds[].tab = CHRONOLOGY`) with **7 rows** in chronological order (Blade Runner 1982, the three 2017 shorts, Black Lotus, 2049 and the 2099 series). Its chip in the app shows only the Timeline option.
 
+- `hellraiser-catalog.json` — the **Hellraiser** saga: **4 universes** and **11 rows**. The Timeline holds the original saga in two universes — `HELLRAISER_ORIGINAL` (Hellraiser 1987, Hellbound 1988, Hellraiser III 1992, Bloodline 1996) and `HELLRAISER_KIRSTY` (Hellseeker 2002, Kirsty's return) — flattened into one rail in that order; the Multiverso tab holds the two unrelated universes `HELLRAISER_STANDALONE` (Inferno, Deader, Hellworld, Revelations, Judgment) and `HELLRAISER_REBOOT` (2022).
+
 ## Schema (v1)
 
 ```json
