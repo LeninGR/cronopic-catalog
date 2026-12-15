@@ -1,9 +1,27 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-15T04:17:25.380Z",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-15T14:03:42.080Z",
+  "sagas": [
+    {
+      "id": "RESIDENT_EVIL",
+      "label": {
+        "es": "Resident Evil",
+        "en": "Resident Evil"
+      }
+    },
+    {
+      "id": "ALIEN",
+      "label": {
+        "es": "Alien",
+        "en": "Alien"
+      }
+    }
+  ],
   "worlds": [
     {
       "id": "RE_ANDERSON",
+      "saga": "RESIDENT_EVIL",
+      "tab": "MULTIVERSE",
       "label": {
         "es": "Resident Evil (Paul W.S. Anderson)",
         "en": "Resident Evil (Paul W.S. Anderson)"
@@ -11,6 +29,8 @@
     },
     {
       "id": "RE_ANIMATED_CANON",
+      "saga": "RESIDENT_EVIL",
+      "tab": "MULTIVERSE",
       "label": {
         "es": "Resident Evil (Animado / Canon Videojuegos)",
         "en": "Resident Evil (Animated / Game Canon)"
@@ -18,6 +38,8 @@
     },
     {
       "id": "RE_SHORTS",
+      "saga": "RESIDENT_EVIL",
+      "tab": "MULTIVERSE",
       "label": {
         "es": "Resident Evil (Cortos y Especiales Animados)",
         "en": "Resident Evil (Shorts and Animated Specials)"
@@ -25,6 +47,8 @@
     },
     {
       "id": "RE_REBOOT_2021",
+      "saga": "RESIDENT_EVIL",
+      "tab": "MULTIVERSE",
       "label": {
         "es": "Resident Evil (Reboot 2021)",
         "en": "Resident Evil (2021 Reboot)"
@@ -32,6 +56,8 @@
     },
     {
       "id": "RE_LIVE_ACTION_SERIES",
+      "saga": "RESIDENT_EVIL",
+      "tab": "MULTIVERSE",
       "label": {
         "es": "Resident Evil (Serie Live-Action)",
         "en": "Resident Evil (Live-Action Series)"
@@ -39,9 +65,38 @@
     },
     {
       "id": "RE_REBOOT_2026",
+      "saga": "RESIDENT_EVIL",
+      "tab": "MULTIVERSE",
       "label": {
         "es": "Resident Evil (Reboot 2026)",
         "en": "Resident Evil (2026 Reboot)"
+      }
+    },
+    {
+      "id": "ALIEN_MAIN_CANON",
+      "saga": "ALIEN",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Alien (Canon Principal: Precuelas + Saga + Romulus)",
+        "en": "Alien (Main Canon: Prequels + Saga + Romulus)"
+      }
+    },
+    {
+      "id": "ALIEN_EARTH_CONTINUITY",
+      "saga": "ALIEN",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Alien (Continuidad Alien: Earth)",
+        "en": "Alien (Alien: Earth Continuity)"
+      }
+    },
+    {
+      "id": "ALIEN_VS_PREDATOR",
+      "saga": "ALIEN",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Alien vs. Predator (Crossover)",
+        "en": "Alien vs. Predator (Crossover)"
       }
     }
   ],
@@ -165,6 +220,118 @@
       "type": "MOVIE",
       "year": 2026,
       "poster": "20/20603903d9eed08f26"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "153570",
+      "title": "Prometheus",
+      "type": "MOVIE",
+      "year": 2012,
+      "poster": "21/2134545561727f6193"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "221366",
+      "title": "Alien: Covenant",
+      "type": "MOVIE",
+      "year": 2017,
+      "poster": "56/5617984697214f76f"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "53624",
+      "title": "Alien",
+      "type": "MOVIE",
+      "year": 1979,
+      "poster": "55/5540326eb78928b1e"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "1862979",
+      "title": "Alien: Romulus",
+      "type": "MOVIE",
+      "year": 2024,
+      "poster": "16/16667909f51f32e29d"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "54128",
+      "title": "Aliens",
+      "type": "MOVIE",
+      "year": 1986,
+      "poster": "80/807706032f5a2b876"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "60954",
+      "title": "Alien 3",
+      "type": "MOVIE",
+      "year": 1992,
+      "poster": "12/123966472c7461b0eb"
+    },
+    {
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "60956",
+      "title": "Alien: Resurrection",
+      "type": "MOVIE",
+      "year": 1997,
+      "poster": "12/1239724165cec3c22c"
+    },
+    {
+      "world": "ALIEN_EARTH_CONTINUITY",
+      "simklId": "2684735",
+      "title": "Alien: Earth",
+      "type": "SHOW",
+      "year": 2025,
+      "poster": "17/1785971520280714e9"
+    },
+    {
+      "world": "ALIEN_EARTH_CONTINUITY",
+      "simklId": "53624",
+      "title": "Alien",
+      "type": "MOVIE",
+      "year": 1979,
+      "poster": "55/5540326eb78928b1e"
+    },
+    {
+      "world": "ALIEN_EARTH_CONTINUITY",
+      "simklId": "54128",
+      "title": "Aliens",
+      "type": "MOVIE",
+      "year": 1986,
+      "poster": "80/807706032f5a2b876"
+    },
+    {
+      "world": "ALIEN_EARTH_CONTINUITY",
+      "simklId": "60954",
+      "title": "Alien 3",
+      "type": "MOVIE",
+      "year": 1992,
+      "poster": "12/123966472c7461b0eb"
+    },
+    {
+      "world": "ALIEN_EARTH_CONTINUITY",
+      "simklId": "60956",
+      "title": "Alien: Resurrection",
+      "type": "MOVIE",
+      "year": 1997,
+      "poster": "12/1239724165cec3c22c"
+    },
+    {
+      "world": "ALIEN_VS_PREDATOR",
+      "simklId": "53662",
+      "title": "Alien vs. Predator",
+      "type": "MOVIE",
+      "year": 2004,
+      "poster": "79/79972261a6666b4d4"
+    },
+    {
+      "world": "ALIEN_VS_PREDATOR",
+      "simklId": "53734",
+      "title": "Aliens vs. Predator: Requiem",
+      "type": "MOVIE",
+      "year": 2007,
+      "poster": "55/55013785c875854ad"
     }
   ]
 }

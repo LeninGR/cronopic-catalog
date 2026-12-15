@@ -10,7 +10,7 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `starwars-catalog.json` — the Star Wars ("El Orden de Star Wars") catalog: **43 canon rows** (6 eras, from The High Republic to the Rise of the First Order, in chronological order) and **13 expansion rows** (4 universes: Visions, Legends, LEGO Star Wars and Game Shows). Every row carries its real Simkl ID, poster path and release year.
 
-- `multiverse-catalog.json` — the **sagas without phases/eras** catalog (the app's "Multiversos" hub chip): **6 independent universes** of Resident Evil — Paul W.S. Anderson's cycle, the animated game canon, the shorts and animated specials, the 2021 reboot, the live-action series and the 2026 reboot — with **15 rows** (films, animated features, shorts and series). There is no connection between those groups and **every reboot is its own universe**, so each one is a separate entry in `worlds[]`. Every row carries its verified Simkl ID and poster. `simklId` stays OPTIONAL in the schema for rows without a verified ficha (they render but cannot open a detail screen). This catalog is the home for any future saga without phases/eras: adding a universe is a catalog edit, never an app release.
+- `multiverse-catalog.json` — the **sagas without phases/eras** catalog (one hub chip per saga in the app): **2 sagas**, **9 independent universes** and **29 rows**. Resident Evil (6 universes, 15 rows: Paul W.S. Anderson's cycle, the animated game canon, the shorts and animated specials, the 2021 reboot, the live-action series and the 2026 reboot) and Alien (3 universes, 14 rows: the main canon — prequels + saga + Romulus — in chronological order, the Alien: Earth continuity — the series plus the four films it shares, duplicated on purpose — and the Alien vs. Predator crossover). Every row carries its verified Simkl ID and poster; there is no `hasScenes` column (the post-credits badge comes from the app's community index). The `tab` of each universe (CHRONOLOGY | MULTIVERSE) drives the Cronología | Multiverso switch of sagas that have a main chronology. This catalog is the home for any future saga without phases/eras: adding a universe or a saga is a catalog edit, never an app release.
 
 ## Schema (v1)
 
@@ -51,40 +51,52 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 - `phase` is one of `PHASE_ONE` … `PHASE_SIX`.
 - `earthId` values come from the curated chronology (e.g. `EARTH-616`, `EARTH-10005`, `MULTIVERSE`).
 
-## Multiverse schema (v1)
+## Multiverse schema (v2)
 
-`multiverse-catalog.json` does NOT use `timeline`/`multiverse`: it lists sagas
-that have no phases or eras, where every continuity and every reboot is an
-independent universe, so it carries one display-order registry and a flat item
-list.
+`multiverse-catalog.json` does NOT use `timeline`/`mapping`: it lists sagas that
+have no phases or eras. One hub chip per saga; inside a saga, every continuity and
+every reboot is an independent universe (a *world*); each world belongs to a tab so
+a saga with a main chronology can offer a Cronología | Multiverso switch.
 
 ```json
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-14T00:00:00.000Z",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-15T00:00:00.000Z",
+  "sagas": [
+    { "id": "RESIDENT_EVIL", "label": { "es": "Resident Evil", "en": "Resident Evil" } },
+    { "id": "ALIEN", "label": { "es": "Alien", "en": "Alien" } }
+  ],
   "worlds": [
-    { "id": "RE_ANDERSON", "label": { "es": "Resident Evil (Paul W.S. Anderson)", "en": "Resident Evil (Paul W.S. Anderson)" } },
-    { "id": "RE_REBOOT_2021", "label": { "es": "Resident Evil (Reboot 2021)", "en": "Resident Evil (2021 Reboot)" } }
+    {
+      "id": "ALIEN_MAIN_CANON",
+      "saga": "ALIEN",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Alien (Canon Principal: Precuelas + Saga + Romulus)",
+        "en": "Alien (Main Canon: Prequels + Saga + Romulus)"
+      }
+    }
   ],
   "items": [
     {
-      "world": "RE_ANDERSON",
-      "simklId": "55060",
-      "title": "Resident Evil",
+      "world": "ALIEN_MAIN_CANON",
+      "simklId": "53624",
+      "title": "Alien",
       "type": "MOVIE",
-      "year": 2002,
-      "poster": "82/8226212d560588e22",
-      "hasScenes": true
+      "year": 1979,
+      "poster": "55/5540326eb78928b1e"
     }
   ]
 }
 ```
 
-- `worlds[]` — the independent universes, in display order (one section each inside the Multiversos chip). Labels are data (per language), never app strings. A reboot is a world of its own, never a row inside another world.
-- `items[]` — the works. Their display order inside a world is the array order; `world` must exist in `worlds[]`.
-- `simklId` is OPTIONAL in the schema: leave it out (or empty) when no Simkl ficha has been verified. Such a row still renders (title, year, type) but the app cannot open a detail screen for it. (Every current Resident Evil row has one.)
-- `type` is `MOVIE`, `SHOW` or `ANIME` (the animated Resident Evil canon lives in Simkl's anime index under its Japanese title, `Biohazard: ...`).
-- `poster` is optional (same `https://simkl.in/posters/{poster}_m.webp` rule as the other catalogs).
+- `sagas[]` — display order of the hub chips. Labels are data (per language), never app strings. A saga's works never show inside another saga's chip.
+- `worlds[]` — display order of the sections inside their saga; `saga` must exist in `sagas[]`. `tab` is `CHRONOLOGY` (the saga's main canon, in the order rows are listed) or `MULTIVERSE` (alternate continuities and crossovers). A saga with at least one `CHRONOLOGY` world shows a Cronología | Multiverso segmented button; a saga without one (Resident Evil) lists all its worlds plainly.
+- `items[]` — the works; their display order inside a world is the array order. `world` must exist in `worlds[]`. A title shared by two universes (Alien in the main canon and in the Alien: Earth continuity) is listed once per world on purpose.
+- `simklId` is OPTIONAL in the schema: leave it out (or empty) when no Simkl ficha has been verified; such a row still renders but the app cannot open a detail screen for it. Every current row has a verified id.
+- `type` is `MOVIE`, `SHOW` or `ANIME`.
+- `poster` is optional (`https://simkl.in/posters/{poster}_m.webp`).
+- There is no `hasScenes` column: the post-credits badge is painted from the app's community index, never from catalog data.
 
 ## How it is generated
 
