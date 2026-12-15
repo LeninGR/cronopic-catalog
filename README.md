@@ -10,7 +10,9 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `starwars-catalog.json` — the Star Wars ("El Orden de Star Wars") catalog: **43 canon rows** (6 eras, from The High Republic to the Rise of the First Order, in chronological order) and **13 expansion rows** (4 universes: Visions, Legends, LEGO Star Wars and Game Shows). Every row carries its real Simkl ID, poster path and release year.
 
-- `multiverse-catalog.json` — the **sagas without phases/eras** catalog (one hub chip per saga in the app): **2 sagas**, **9 independent universes** and **29 rows**. Resident Evil (6 universes, 15 rows: Paul W.S. Anderson's cycle, the animated game canon, the shorts and animated specials, the 2021 reboot, the live-action series and the 2026 reboot) and Alien (3 universes, 14 rows: the main canon — prequels + saga + Romulus — in chronological order, the Alien: Earth continuity — the series plus the four films it shares, duplicated on purpose — and the Alien vs. Predator crossover). Every row carries its verified Simkl ID and poster; there is no `hasScenes` column (the post-credits badge comes from the app's community index). The `tab` of each universe (CHRONOLOGY | MULTIVERSE) drives the Cronología | Multiverso switch of sagas that have a main chronology. This catalog is the home for any future saga without phases/eras: adding a universe or a saga is a catalog edit, never an app release.
+- `resident-evil-catalog.json` — the **Resident Evil** saga (no phases/eras): **6 independent universes** (Paul W.S. Anderson's cycle, the animated game canon, the shorts and animated specials, the 2021 reboot, the live-action series and the 2026 reboot) with **15 rows**. Every row carries its verified Simkl ID and poster; there is no `hasScenes` column (the post-credits badge comes from the app's community index).
+
+- `alien-catalog.json` — the **Alien** saga (no phases/eras): **3 universes** with **14 rows** — the main canon (prequels + saga + Romulus, in chronological order), the Alien: Earth continuity (the series plus the four films it shares, duplicated on purpose) and the Alien vs. Predator crossover. `tab` (CHRONOLOGY | MULTIVERSE) drives the app's Cronología | Multiverso switch.
 
 ## Schema (v1)
 
@@ -51,25 +53,24 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 - `phase` is one of `PHASE_ONE` … `PHASE_SIX`.
 - `earthId` values come from the curated chronology (e.g. `EARTH-616`, `EARTH-10005`, `MULTIVERSE`).
 
-## Multiverse schema (v2)
+## Multiverse saga schema (v1)
 
-`multiverse-catalog.json` does NOT use `timeline`/`mapping`: it lists sagas that
-have no phases or eras. One hub chip per saga; inside a saga, every continuity and
-every reboot is an independent universe (a *world*); each world belongs to a tab so
-a saga with a main chronology can offer a Cronología | Multiverso switch.
+The multiverse sagas use **one self-contained catalog file per saga** at the
+repository root (like `mcu-catalog.json`, `dcu-catalog.json` and
+`starwars-catalog.json`): `resident-evil-catalog.json`, `alien-catalog.json`, ...
+There is no index/manifest: the app ships the saga registry (id, labels and file
+name) in its generated seed, fetches each saga's file directly from `main`, and
+caches each one separately. A saga with no phases or eras is a list of
+independent universes (`worlds`) and works (`items`).
 
 ```json
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "updatedAt": "2026-12-15T00:00:00.000Z",
-  "sagas": [
-    { "id": "RESIDENT_EVIL", "label": { "es": "Resident Evil", "en": "Resident Evil" } },
-    { "id": "ALIEN", "label": { "es": "Alien", "en": "Alien" } }
-  ],
+  "saga": { "id": "ALIEN", "label": { "es": "Alien", "en": "Alien" } },
   "worlds": [
     {
       "id": "ALIEN_MAIN_CANON",
-      "saga": "ALIEN",
       "tab": "CHRONOLOGY",
       "label": {
         "es": "Alien (Canon Principal: Precuelas + Saga + Romulus)",
@@ -90,8 +91,8 @@ a saga with a main chronology can offer a Cronología | Multiverso switch.
 }
 ```
 
-- `sagas[]` — display order of the hub chips. Labels are data (per language), never app strings. A saga's works never show inside another saga's chip.
-- `worlds[]` — display order of the sections inside their saga; `saga` must exist in `sagas[]`. `tab` is `CHRONOLOGY` (the saga's main canon, in the order rows are listed) or `MULTIVERSE` (alternate continuities and crossovers). A saga with at least one `CHRONOLOGY` world shows a Cronología | Multiverso segmented button; a saga without one (Resident Evil) lists all its worlds plainly.
+- `saga` — the saga the file belongs to (`id` + per-language label). The app rejects a file whose `saga.id` does not match the saga it fetched it for.
+- `worlds[]` — display order of the sections inside the saga. `tab` is `CHRONOLOGY` (the saga's main canon, in the order rows are listed) or `MULTIVERSE` (alternate continuities and crossovers). A saga with at least one `CHRONOLOGY` world shows a Cronología | Multiverso segmented button; a saga without one (Resident Evil) lists all its worlds plainly.
 - `items[]` — the works; their display order inside a world is the array order. `world` must exist in `worlds[]`. A title shared by two universes (Alien in the main canon and in the Alien: Earth continuity) is listed once per world on purpose.
 - `simklId` is OPTIONAL in the schema: leave it out (or empty) when no Simkl ficha has been verified; such a row still renders but the app cannot open a detail screen for it. Every current row has a verified id.
 - `type` is `MOVIE`, `SHOW` or `ANIME`.
@@ -100,7 +101,7 @@ a saga with a main chronology can offer a Cronología | Multiverso switch.
 
 ## How it is generated
 
-Produced by the capture tooling in the Cronopic app repository (`tools/mcu-catalog/` for MCU, `tools/dcu-catalog/` for DCU, `tools/starwars-catalog/` for Star Wars and `tools/multiverse-catalog/` for the Multiversos chip): the curated structure (phases/blocks/eras, universes, order) is authored there, and every Simkl ID + poster is resolved once against the Simkl API and verified by title + year. `tools/multiverse-catalog/generate-bundled.mjs` also emits the app's offline seed from the same file.
+Produced by the capture tooling in the Cronopic app repository (`tools/mcu-catalog/` for MCU, `tools/dcu-catalog/` for DCU, `tools/starwars-catalog/` for Star Wars and `tools/multiverse-catalog/` for the Multiversos chip): the curated structure (phases/blocks/eras, universes, order) is authored there, and every Simkl ID + poster is resolved once against the Simkl API and verified by title + year. `tools/multiverse-catalog/generate-bundled.mjs` emits the app's offline seed and the per-saga hosted files (`tools/multiverse-catalog/hosted/`, copied here) from the same curated source.
 
 This repository exists so the app can fetch the whole catalog with a **single request** instead of resolving hundreds of IDs at runtime.
 
