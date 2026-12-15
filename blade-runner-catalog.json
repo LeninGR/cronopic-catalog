@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T16:33:16.723Z",
+  "saga": {
+    "id": "BLADE_RUNNER",
+    "label": {
+      "es": "Blade Runner",
+      "en": "Blade Runner"
+    }
+  },
+  "worlds": [
+    {
+      "id": "BLADE_RUNNER_TIMELINE",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Blade Runner",
+        "en": "Blade Runner"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "474848",
+      "title": "Blade Runner",
+      "type": "MOVIE",
+      "year": 1982,
+      "poster": "78/78624487fe8b54002"
+    },
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "718483",
+      "title": "Blade Runner Black Out 2022",
+      "type": "ANIME",
+      "year": 2017,
+      "poster": "65/65193124dba564ba9"
+    },
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "978165",
+      "title": "Blade Runner: Black Lotus",
+      "type": "ANIME",
+      "year": 2021,
+      "poster": "11/1196005198a400952e"
+    },
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "714194",
+      "title": "2036: Nexus Dawn",
+      "type": "MOVIE",
+      "year": 2017,
+      "poster": "67/67380464cb67af3e2"
+    },
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "718630",
+      "title": "2048: Nowhere to Run",
+      "type": "MOVIE",
+      "year": 2017,
+      "poster": "67/6737994eba65a56a8"
+    },
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "489468",
+      "title": "Blade Runner 2049",
+      "type": "MOVIE",
+      "year": 2017,
+      "poster": "60/6082606aea78c488e"
+    },
+    {
+      "world": "BLADE_RUNNER_TIMELINE",
+      "simklId": "1993939",
+      "title": "Blade Runner 2099",
+      "type": "SHOW",
+      "year": 2026,
+      "poster": "20/208591933656f77b47"
+    }
+  ]
+}

@@ -14,6 +14,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `alien-catalog.json` — the **Alien** saga (no phases/eras): **3 universes** with **14 rows** — the main canon (prequels + saga + Romulus, in chronological order), the Alien: Earth continuity (the series plus the four films it shares, duplicated on purpose) and the Alien vs. Predator crossover. `tab` (CHRONOLOGY | MULTIVERSE) drives the app's Cronología | Multiverso switch.
 
+- `blade-runner-catalog.json` — the **Blade Runner** saga: a single universe (`worlds[].tab = CHRONOLOGY`) with **7 rows** in chronological order (Blade Runner 1982, the three 2017 shorts, Black Lotus, 2049 and the 2099 series). Its chip in the app shows only the Timeline option.
+
 ## Schema (v1)
 
 ```json
@@ -57,7 +59,7 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 The multiverse sagas use **one self-contained catalog file per saga** at the
 repository root (like `mcu-catalog.json`, `dcu-catalog.json` and
-`starwars-catalog.json`): `resident-evil-catalog.json`, `alien-catalog.json`, ...
+`starwars-catalog.json`): `resident-evil-catalog.json`, `alien-catalog.json`, `blade-runner-catalog.json`, ...
 There is no index/manifest: the app ships the saga registry (id, labels and file
 name) in its generated seed, fetches each saga's file directly from `main`, and
 caches each one separately. A saga with no phases or eras is a list of
