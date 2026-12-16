@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T14:47:58.498Z",
+  "saga": {
+    "id": "PREDATOR",
+    "label": {
+      "es": "Predator",
+      "en": "Predator"
+    }
+  },
+  "worlds": [
+    {
+      "id": "PREDATOR_CANON",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Predator (Canon Principal)",
+        "en": "Predator (Main Canon)"
+      }
+    },
+    {
+      "id": "PREDATOR_AVP_CROSSOVER",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Alien vs. Predator (Crossover)",
+        "en": "Alien vs. Predator (Crossover)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "1482682",
+      "title": "Prey",
+      "type": "MOVIE",
+      "year": 2022,
+      "poster": "12/1285076941ef9b525a"
+    },
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "2618257",
+      "title": "Predator: Killer of Killers",
+      "type": "MOVIE",
+      "year": 2025,
+      "poster": "17/17998021807b7a7bcd"
+    },
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "53200",
+      "title": "Predator",
+      "type": "MOVIE",
+      "year": 1987,
+      "poster": "12/12841791b152697da0"
+    },
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "53310",
+      "title": "Predator 2",
+      "type": "MOVIE",
+      "year": 1990,
+      "poster": "10/104762505fff6aabc4"
+    },
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "506572",
+      "title": "The Predator",
+      "type": "MOVIE",
+      "year": 2018,
+      "poster": "72/7294138bacdcff318"
+    },
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "96086",
+      "title": "Predators",
+      "type": "MOVIE",
+      "year": 2010,
+      "poster": "57/5724752a56b5b656f"
+    },
+    {
+      "world": "PREDATOR_CANON",
+      "simklId": "2372907",
+      "title": "Predator: Badlands",
+      "type": "MOVIE",
+      "year": 2025,
+      "poster": "17/17740932195a612d41"
+    },
+    {
+      "world": "PREDATOR_AVP_CROSSOVER",
+      "simklId": "53662",
+      "title": "Alien vs. Predator",
+      "type": "MOVIE",
+      "year": 2004,
+      "poster": "79/79972261a6666b4d4"
+    },
+    {
+      "world": "PREDATOR_AVP_CROSSOVER",
+      "simklId": "53734",
+      "title": "Aliens vs. Predator: Requiem",
+      "type": "MOVIE",
+      "year": 2007,
+      "poster": "55/55013785c875854ad"
+    }
+  ]
+}

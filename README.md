@@ -18,6 +18,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `hellraiser-catalog.json` — the **Hellraiser** saga: **4 universes** and **11 rows**. The Timeline holds the original saga in two universes — `HELLRAISER_ORIGINAL` (Hellraiser 1987, Hellbound 1988, Hellraiser III 1992, Bloodline 1996) and `HELLRAISER_KIRSTY` (Hellseeker 2002, Kirsty's return) — flattened into one rail in that order; the Multiverso tab holds the two unrelated universes `HELLRAISER_STANDALONE` (Inferno, Deader, Hellworld, Revelations, Judgment) and `HELLRAISER_REBOOT` (2022).
 
+- `predator-catalog.json` — the **Predator** saga: **2 universes**, **9 rows**. The Timeline holds `PREDATOR_CANON` (Prey 2022, Predator: Killer of Killers 2025, Predator 1987, Predator 2 1990, The Predator 2018, Predators 2010, Predator: Badlands 2025) in that order; the Multiverso tab holds `PREDATOR_AVP_CROSSOVER` (Alien vs. Predator 2004, Aliens vs. Predator: Requiem 2007).
+
 ## Schema (v1)
 
 ```json
