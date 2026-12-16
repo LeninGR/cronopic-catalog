@@ -24,6 +24,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `harry-potter-catalog.json` — the **Harry Potter** (Wizarding World) saga: **2 universes**, **12 rows**. The Timeline holds `WIZARDING_WORLD_FILMS` (the three Fantastic Beasts films, then the eight Harry Potter films, in the owner's order); the Multiverso tab holds `WIZARDING_WORLD_SERIES` (HBO series / reboot, 2026, SHOW — no Simkl ficha yet, the row renders without navigating).
 
+- `terminator-catalog.json` — the **Terminator** saga: **5 universes**, **12 rows**. The Timeline holds `TERMINATOR_ORIGINAL` (The Terminator 1984, Terminator 2 1991, Terminator 3 2003, Terminator Salvation 2009); the Multiverso tab holds `TERMINATOR_SCC` (The Terminator, Terminator 2 and The Sarah Connor Chronicles, SHOW), `TERMINATOR_GENISYS` (2015), `TERMINATOR_DARK_FATE` (The Terminator, Terminator 2 and Dark Fate 2019) and `TERMINATOR_NETFLIX_ANIME` (Terminator Zero 2024, ANIME).
+
 ## Schema (v1)
 
 ```json

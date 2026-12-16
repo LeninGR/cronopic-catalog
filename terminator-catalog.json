@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T22:11:49.097Z",
+  "saga": {
+    "id": "TERMINATOR",
+    "label": {
+      "es": "Terminator",
+      "en": "Terminator"
+    }
+  },
+  "worlds": [
+    {
+      "id": "TERMINATOR_ORIGINAL",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Terminator (Línea Original / T3 y Salvation)",
+        "en": "Terminator (Original Line / T3 and Salvation)"
+      }
+    },
+    {
+      "id": "TERMINATOR_SCC",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Terminator (Línea The Sarah Connor Chronicles)",
+        "en": "Terminator (The Sarah Connor Chronicles Line)"
+      }
+    },
+    {
+      "id": "TERMINATOR_GENISYS",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Terminator (Línea Genisys)",
+        "en": "Terminator (Genisys Line)"
+      }
+    },
+    {
+      "id": "TERMINATOR_DARK_FATE",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Terminator (Línea Dark Fate / Canon James Cameron)",
+        "en": "Terminator (Dark Fate Line / James Cameron Canon)"
+      }
+    },
+    {
+      "id": "TERMINATOR_NETFLIX_ANIME",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Terminator (Línea Anime Netflix)",
+        "en": "Terminator (Netflix Anime Line)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "TERMINATOR_ORIGINAL",
+      "simklId": "53396",
+      "title": "The Terminator",
+      "type": "MOVIE",
+      "year": 1984,
+      "poster": "67/67435061971d5aa47"
+    },
+    {
+      "world": "TERMINATOR_ORIGINAL",
+      "simklId": "53510",
+      "title": "Terminator 2: Judgment Day",
+      "type": "MOVIE",
+      "year": 1991,
+      "poster": "13/130816999ec9e47538"
+    },
+    {
+      "world": "TERMINATOR_ORIGINAL",
+      "simklId": "53536",
+      "title": "Terminator 3: Rise of the Machines",
+      "type": "MOVIE",
+      "year": 2003,
+      "poster": "65/6539476cfb917cac9"
+    },
+    {
+      "world": "TERMINATOR_ORIGINAL",
+      "simklId": "53866",
+      "title": "Terminator Salvation",
+      "type": "MOVIE",
+      "year": 2009,
+      "poster": "57/571396881679278e5"
+    },
+    {
+      "world": "TERMINATOR_SCC",
+      "simklId": "53396",
+      "title": "The Terminator",
+      "type": "MOVIE",
+      "year": 1984,
+      "poster": "67/67435061971d5aa47"
+    },
+    {
+      "world": "TERMINATOR_SCC",
+      "simklId": "53510",
+      "title": "Terminator 2: Judgment Day",
+      "type": "MOVIE",
+      "year": 1991,
+      "poster": "13/130816999ec9e47538"
+    },
+    {
+      "world": "TERMINATOR_SCC",
+      "simklId": "10251",
+      "title": "Terminator: The Sarah Connor Chronicles",
+      "type": "SHOW",
+      "year": 2008,
+      "poster": "47/4705086d4535b9d"
+    },
+    {
+      "world": "TERMINATOR_GENISYS",
+      "simklId": "179868",
+      "title": "Terminator Genisys",
+      "type": "MOVIE",
+      "year": 2015,
+      "poster": "65/65530423065511ab3"
+    },
+    {
+      "world": "TERMINATOR_DARK_FATE",
+      "simklId": "53396",
+      "title": "The Terminator",
+      "type": "MOVIE",
+      "year": 1984,
+      "poster": "67/67435061971d5aa47"
+    },
+    {
+      "world": "TERMINATOR_DARK_FATE",
+      "simklId": "53510",
+      "title": "Terminator 2: Judgment Day",
+      "type": "MOVIE",
+      "year": 1991,
+      "poster": "13/130816999ec9e47538"
+    },
+    {
+      "world": "TERMINATOR_DARK_FATE",
+      "simklId": "416610",
+      "title": "Terminator: Dark Fate",
+      "type": "MOVIE",
+      "year": 2019,
+      "poster": "84/8434940732d5e6947"
+    },
+    {
+      "world": "TERMINATOR_NETFLIX_ANIME",
+      "simklId": "2547958",
+      "title": "Terminator Zero",
+      "type": "ANIME",
+      "year": 2024,
+      "poster": "16/162887151063cdbfac"
+    }
+  ]
+}
