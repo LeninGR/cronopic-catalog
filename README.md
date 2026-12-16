@@ -10,7 +10,7 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `starwars-catalog.json` — the Star Wars ("El Orden de Star Wars") catalog: **43 canon rows** (6 eras, from The High Republic to the Rise of the First Order, in chronological order) and **13 expansion rows** (4 universes: Visions, Legends, LEGO Star Wars and Game Shows). Every row carries its real Simkl ID, poster path and release year.
 
-- `resident-evil-catalog.json` — the **Resident Evil** saga (no phases/eras): **6 independent universes** (Paul W.S. Anderson's cycle, the animated game canon, the shorts and animated specials, the 2021 reboot, the live-action series and the 2026 reboot) with **15 rows**. Every row carries its verified Simkl ID and poster; there is no `hasScenes` column (the post-credits badge comes from the app's community index).
+- `resident-evil-catalog.json` — the **Resident Evil** saga (no phases/eras): **6 independent universes** with **15 rows**. The Timeline holds `RE_ANDERSON` (Paul W.S. Anderson / Milla Jovovich cycle, 6 films); the Multiverso tab holds the animated game canon, the shorts and animated specials, the 2021 reboot, the live-action series and the 2026 reboot. Every row carries its verified Simkl ID and poster; there is no `hasScenes` column (the post-credits badge comes from the app's community index).
 
 - `alien-catalog.json` — the **Alien** saga (no phases/eras): **3 universes** with **14 rows** — the main canon (prequels + saga + Romulus, in chronological order), the Alien: Earth continuity (the series plus the four films it shares, duplicated on purpose) and the Alien vs. Predator crossover. `tab` (CHRONOLOGY | MULTIVERSE) drives the app's Cronología | Multiverso switch.
 
@@ -21,6 +21,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 - `predator-catalog.json` — the **Predator** saga: **2 universes**, **9 rows**. The Timeline holds `PREDATOR_CANON` (Prey 2022, Predator: Killer of Killers 2025, Predator 1987, Predator 2 1990, The Predator 2018, Predators 2010, Predator: Badlands 2025) in that order; the Multiverso tab holds `PREDATOR_AVP_CROSSOVER` (Alien vs. Predator 2004, Aliens vs. Predator: Requiem 2007).
 
 - `middle-earth-catalog.json` — the **Middle-earth** saga: **3 universes**, **12 rows**. The Timeline holds `MIDDLE_EARTH_JACKSON` (Peter Jackson / New Line continuity: The War of the Rohirrim 2024, the three Hobbit films, The Hunt for Gollum 2027 and the three Lord of the Rings films, in the owner's order); the Multiverso tab holds `MIDDLE_EARTH_SERIES` (The Rings of Power, SHOW) and `MIDDLE_EARTH_CLASSIC_ANIMATION` (The Hobbit 1977, The Lord of the Rings 1978, The Return of the King 1980).
+
+- `harry-potter-catalog.json` — the **Harry Potter** (Wizarding World) saga: **2 universes**, **12 rows**. The Timeline holds `WIZARDING_WORLD_FILMS` (the three Fantastic Beasts films, then the eight Harry Potter films, in the owner's order); the Multiverso tab holds `WIZARDING_WORLD_SERIES` (HBO series / reboot, 2026, SHOW — no Simkl ficha yet, the row renders without navigating).
 
 ## Schema (v1)
 

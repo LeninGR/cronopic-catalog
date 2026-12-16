@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T22:03:25.031Z",
+  "saga": {
+    "id": "HARRY_POTTER",
+    "label": {
+      "es": "Harry Potter",
+      "en": "Harry Potter"
+    }
+  },
+  "worlds": [
+    {
+      "id": "WIZARDING_WORLD_FILMS",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Wizarding World (Saga Cinematográfica)",
+        "en": "Wizarding World (Film Saga)"
+      }
+    },
+    {
+      "id": "WIZARDING_WORLD_SERIES",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Wizarding World (Serie HBO / Reboot)",
+        "en": "Wizarding World (HBO Series / Reboot)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "360608",
+      "title": "Fantastic Beasts 1",
+      "type": "MOVIE",
+      "year": 2016,
+      "poster": "94/94391841886843c58"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "493346",
+      "title": "Crimes of Grindelwald",
+      "type": "MOVIE",
+      "year": 2018,
+      "poster": "78/7824976b3cc15659b"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "493348",
+      "title": "Secrets of Dumbledore",
+      "type": "MOVIE",
+      "year": 2022,
+      "poster": "12/125666130c91c9230a"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "54112",
+      "title": "Philosopher's Stone",
+      "type": "MOVIE",
+      "year": 2001,
+      "poster": "73/7363000c3726c2038"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "54114",
+      "title": "Chamber of Secrets",
+      "type": "MOVIE",
+      "year": 2002,
+      "poster": "54/5456742c5450c5ab4"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "54116",
+      "title": "Prisoner of Azkaban",
+      "type": "MOVIE",
+      "year": 2004,
+      "poster": "97/9742606898ba33958"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "54118",
+      "title": "Goblet of Fire",
+      "type": "MOVIE",
+      "year": 2005,
+      "poster": "74/748045819ee98f6af"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "54120",
+      "title": "Order of the Phoenix",
+      "type": "MOVIE",
+      "year": 2007,
+      "poster": "98/9813994ec89018b9b"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "54240",
+      "title": "Half-Blood Prince",
+      "type": "MOVIE",
+      "year": 2009,
+      "poster": "10/104814325c8bd4f005"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "67142",
+      "title": "Deathly Hallows Part 1",
+      "type": "MOVIE",
+      "year": 2010,
+      "poster": "63/6375668a7d983d5d2"
+    },
+    {
+      "world": "WIZARDING_WORLD_FILMS",
+      "simklId": "67144",
+      "title": "Deathly Hallows Part 2",
+      "type": "MOVIE",
+      "year": 2011,
+      "poster": "63/6375760f831bc67c4"
+    },
+    {
+      "world": "WIZARDING_WORLD_SERIES",
+      "simklId": "2140963",
+      "title": "Harry Potter",
+      "type": "SHOW",
+      "year": 2026,
+      "poster": "19/19732321518ada84bf"
+    }
+  ]
+}
