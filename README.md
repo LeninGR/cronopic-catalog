@@ -20,6 +20,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `predator-catalog.json` — the **Predator** saga: **2 universes**, **9 rows**. The Timeline holds `PREDATOR_CANON` (Prey 2022, Predator: Killer of Killers 2025, Predator 1987, Predator 2 1990, The Predator 2018, Predators 2010, Predator: Badlands 2025) in that order; the Multiverso tab holds `PREDATOR_AVP_CROSSOVER` (Alien vs. Predator 2004, Aliens vs. Predator: Requiem 2007).
 
+- `middle-earth-catalog.json` — the **Middle-earth** saga: **3 universes**, **12 rows**. The Timeline holds `MIDDLE_EARTH_JACKSON` (Peter Jackson / New Line continuity: The War of the Rohirrim 2024, the three Hobbit films, The Hunt for Gollum 2027 and the three Lord of the Rings films, in the owner's order); the Multiverso tab holds `MIDDLE_EARTH_SERIES` (The Rings of Power, SHOW) and `MIDDLE_EARTH_CLASSIC_ANIMATION` (The Hobbit 1977, The Lord of the Rings 1978, The Return of the King 1980).
+
 ## Schema (v1)
 
 ```json

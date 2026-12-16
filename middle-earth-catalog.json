@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T16:04:18.404Z",
+  "saga": {
+    "id": "MIDDLE_EARTH",
+    "label": {
+      "es": "Tierra Media",
+      "en": "Middle-earth"
+    }
+  },
+  "worlds": [
+    {
+      "id": "MIDDLE_EARTH_JACKSON",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "Middle-earth (Continuidad Peter Jackson / New Line)",
+        "en": "Middle-earth (Peter Jackson / New Line Continuity)"
+      }
+    },
+    {
+      "id": "MIDDLE_EARTH_SERIES",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Middle-earth (Serie Amazon)",
+        "en": "Middle-earth (Amazon Series)"
+      }
+    },
+    {
+      "id": "MIDDLE_EARTH_CLASSIC_ANIMATION",
+      "tab": "MULTIVERSE",
+      "label": {
+        "es": "Middle-earth (Animación Clásica)",
+        "en": "Middle-earth (Classic Animation)"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "1856502",
+      "title": "The Lord of the Rings: The War of the Rohirrim",
+      "type": "MOVIE",
+      "year": 2024,
+      "poster": "16/16465153562bc03618"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "118702",
+      "title": "The Hobbit: An Unexpected Journey",
+      "type": "MOVIE",
+      "year": 2012,
+      "poster": "97/97677483e390fffbb"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "131720",
+      "title": "The Hobbit: The Desolation of Smaug",
+      "type": "MOVIE",
+      "year": 2013,
+      "poster": "10/10478044ca134567dc"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "217404",
+      "title": "The Hobbit: The Battle of the Five Armies",
+      "type": "MOVIE",
+      "year": 2014,
+      "poster": "97/97664663269c4605e"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "2104741",
+      "title": "The Lord of the Rings: The Hunt for Gollum",
+      "type": "MOVIE",
+      "year": 2027,
+      "poster": "19/198434313042bc8763"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "53226",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "type": "MOVIE",
+      "year": 2001,
+      "poster": "55/5536192a8bdcf6e0f"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "53228",
+      "title": "The Lord of the Rings: The Two Towers",
+      "type": "MOVIE",
+      "year": 2002,
+      "poster": "79/793112fa4201b724"
+    },
+    {
+      "world": "MIDDLE_EARTH_JACKSON",
+      "simklId": "53230",
+      "title": "The Lord of the Rings: The Return of the King",
+      "type": "MOVIE",
+      "year": 2003,
+      "poster": "63/6395980d37b3d516b"
+    },
+    {
+      "world": "MIDDLE_EARTH_SERIES",
+      "simklId": "1140156",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "type": "SHOW",
+      "year": 2022,
+      "poster": "12/12241199f59a8d73ff"
+    },
+    {
+      "world": "MIDDLE_EARTH_CLASSIC_ANIMATION",
+      "simklId": "54800",
+      "title": "The Hobbit",
+      "type": "MOVIE",
+      "year": 1977,
+      "poster": "97/97672349de30b2b28"
+    },
+    {
+      "world": "MIDDLE_EARTH_CLASSIC_ANIMATION",
+      "simklId": "53232",
+      "title": "The Lord of the Rings",
+      "type": "MOVIE",
+      "year": 1978,
+      "poster": "19/194125394971f863cd"
+    },
+    {
+      "world": "MIDDLE_EARTH_CLASSIC_ANIMATION",
+      "simklId": "54798",
+      "title": "The Return of the King",
+      "type": "MOVIE",
+      "year": 1980,
+      "poster": "17/17476487ed75eb4066"
+    }
+  ]
+}
