@@ -32,6 +32,7 @@
       "simklId": "718483",
       "title": "Blade Runner Black Out 2022",
       "type": "ANIME",
+      "anime_type": "movie",
       "year": 2017,
       "poster": "65/65193124dba564ba9"
     },
@@ -40,6 +41,7 @@
       "simklId": "978165",
       "title": "Blade Runner: Black Lotus",
       "type": "ANIME",
+      "anime_type": "tv",
       "year": 2021,
       "poster": "11/1196005198a400952e"
     },

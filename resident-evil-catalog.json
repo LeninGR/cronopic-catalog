@@ -112,6 +112,7 @@
       "simklId": "41253",
       "title": "Resident Evil: Degeneration",
       "type": "ANIME",
+      "anime_type": "movie",
       "year": 2008,
       "poster": "10/10142068ce5b8c2c1f"
     },
@@ -120,6 +121,7 @@
       "simklId": "37588",
       "title": "Resident Evil: Damnation",
       "type": "ANIME",
+      "anime_type": "movie",
       "year": 2012,
       "poster": "15/15179183122d838cf2"
     },
@@ -128,6 +130,7 @@
       "simklId": "530346",
       "title": "Resident Evil: Vendetta",
       "type": "ANIME",
+      "anime_type": "movie",
       "year": 2017,
       "poster": "14/14256573bdc31a7d1a"
     },
@@ -136,6 +139,7 @@
       "simklId": "1442291",
       "title": "Resident Evil: Infinite Darkness",
       "type": "ANIME",
+      "anime_type": "tv",
       "year": 2021,
       "poster": "11/11438896ce6abc6a46"
     },
@@ -152,6 +156,7 @@
       "simklId": "37407",
       "title": "Biohazard 4D-Executer",
       "type": "ANIME",
+      "anime_type": "movie",
       "year": 2000,
       "poster": "20/2056425792d260a68c"
     },
