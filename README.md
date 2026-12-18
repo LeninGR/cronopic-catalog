@@ -26,6 +26,8 @@ Curated catalog data for the **Cronopic** app — a Simkl client for movies, TV 
 
 - `terminator-catalog.json` — the **Terminator** saga: **5 universes**, **12 rows**. The Timeline holds `TERMINATOR_ORIGINAL` (The Terminator 1984, Terminator 2 1991, Terminator 3 2003, Terminator Salvation 2009); the Multiverso tab holds `TERMINATOR_SCC` (The Terminator, Terminator 2 and The Sarah Connor Chronicles, SHOW), `TERMINATOR_GENISYS` (2015), `TERMINATOR_DARK_FATE` (The Terminator, Terminator 2 and Dark Fate 2019) and `TERMINATOR_NETFLIX_ANIME` (Terminator Zero 2024, ANIME).
 
+- `monsterverse-catalog.json` — the **MonsterVerse** saga: a single universe (`worlds[].tab = CHRONOLOGY`) with **8 rows** in the owner's order: Kong: Skull Island 2017, Skull Island 2023 (ANIME, `anime_type: tv`), Godzilla 2014, Monarch: Legacy of Monsters 2023 (SHOW), Godzilla: King of the Monsters 2019, Godzilla vs. Kong 2021, Godzilla x Kong: The New Empire 2024 and Godzilla x Kong: Supernova 2027. Its chip in the app shows only the Timeline option.
+
 ## Schema (v1)
 
 ```json

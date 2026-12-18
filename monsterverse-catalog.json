@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T21:37:24.139Z",
+  "saga": {
+    "id": "MONSTERVERSE",
+    "label": {
+      "es": "MonsterVerse",
+      "en": "MonsterVerse"
+    }
+  },
+  "worlds": [
+    {
+      "id": "MONSTERVERSE_TIMELINE",
+      "tab": "CHRONOLOGY",
+      "label": {
+        "es": "MonsterVerse",
+        "en": "MonsterVerse"
+      }
+    }
+  ],
+  "items": [
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "420168",
+      "title": "Kong: Skull Island",
+      "type": "MOVIE",
+      "year": 2017,
+      "poster": "54/5478724a99f5afbd0"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "1929415",
+      "title": "Skull Island",
+      "type": "ANIME",
+      "anime_type": "tv",
+      "year": 2023,
+      "poster": "14/1409153571ed199989"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "219384",
+      "title": "Godzilla",
+      "type": "MOVIE",
+      "year": 2014,
+      "poster": "11/114649683cfbd50a70"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "1956423",
+      "title": "Monarch: Legacy of Monsters",
+      "type": "SHOW",
+      "year": 2023,
+      "poster": "19/1947202173d2f4fbe9"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "550842",
+      "title": "Godzilla: King of the Monsters",
+      "type": "MOVIE",
+      "year": 2019,
+      "poster": "85/8594768fd0f97569b"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "588442",
+      "title": "Godzilla vs. Kong",
+      "type": "MOVIE",
+      "year": 2021,
+      "poster": "11/1101480295da9961f4"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "1623536",
+      "title": "Godzilla x Kong: The New Empire",
+      "type": "MOVIE",
+      "year": 2024,
+      "poster": "15/155734572031dfa159"
+    },
+    {
+      "world": "MONSTERVERSE_TIMELINE",
+      "simklId": "2462027",
+      "title": "Godzilla x Kong: Supernova",
+      "type": "MOVIE",
+      "year": 2027,
+      "poster": "21/214340890eba0fffed"
+    }
+  ]
+}
