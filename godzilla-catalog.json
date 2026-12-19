@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T23:33:03.760Z",
+  "phases": [
+    {
+      "id": "SHOWA",
+      "label": {
+        "es": "Era Showa",
+        "en": "Showa Era"
+      }
+    },
+    {
+      "id": "HEISEI",
+      "label": {
+        "es": "Era Heisei",
+        "en": "Heisei Era"
+      }
+    },
+    {
+      "id": "MILLENNIUM",
+      "label": {
+        "es": "Era Millennium",
+        "en": "Millennium Era"
+      }
+    },
+    {
+      "id": "REIWA",
+      "label": {
+        "es": "Era Reiwa",
+        "en": "Reiwa Era"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "simklId": "1197153",
+      "title": "Godzilla",
+      "phase": "SHOWA",
+      "chronologicalOrder": 1,
+      "type": "MOVIE",
+      "year": 1954,
+      "poster": "18/185800959c5c6d058d",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634438",
+      "title": "Godzilla Raids Again",
+      "phase": "SHOWA",
+      "chronologicalOrder": 2,
+      "type": "MOVIE",
+      "year": 1955,
+      "poster": "11/116155242ea0eb0c03",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1304850",
+      "title": "King Kong vs. Godzilla",
+      "phase": "SHOWA",
+      "chronologicalOrder": 3,
+      "type": "MOVIE",
+      "year": 1962,
+      "poster": "10/10941492b760277e6c",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1632868",
+      "title": "Mothra vs. Godzilla",
+      "phase": "SHOWA",
+      "chronologicalOrder": 4,
+      "type": "MOVIE",
+      "year": 1964,
+      "poster": "12/12904351710b3c997a",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1633628",
+      "title": "Ghidorah, the Three-Headed Monster",
+      "phase": "SHOWA",
+      "chronologicalOrder": 5,
+      "type": "MOVIE",
+      "year": 1964,
+      "poster": "13/1386340538328296a8",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1340812",
+      "title": "Invasion of Astro-Monster",
+      "phase": "SHOWA",
+      "chronologicalOrder": 6,
+      "type": "MOVIE",
+      "year": 1965,
+      "poster": "14/149226350cff3f39e4",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1633930",
+      "title": "Ebirah, Horror of the Deep",
+      "phase": "SHOWA",
+      "chronologicalOrder": 7,
+      "type": "MOVIE",
+      "year": 1966,
+      "poster": "13/138645674f89d97b74",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634026",
+      "title": "Son of Godzilla",
+      "phase": "SHOWA",
+      "chronologicalOrder": 8,
+      "type": "MOVIE",
+      "year": 1967,
+      "poster": "11/113468263314ff4413",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1403894",
+      "title": "Destroy All Monsters",
+      "phase": "SHOWA",
+      "chronologicalOrder": 9,
+      "type": "MOVIE",
+      "year": 1968,
+      "poster": "10/10147732a67e204d0f",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634458",
+      "title": "All Monsters Attack",
+      "phase": "SHOWA",
+      "chronologicalOrder": 10,
+      "type": "MOVIE",
+      "year": 1969,
+      "poster": "11/11358912017df8eaba",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1651302",
+      "title": "Godzilla vs. Hedorah",
+      "phase": "SHOWA",
+      "chronologicalOrder": 11,
+      "type": "MOVIE",
+      "year": 1971,
+      "poster": "11/114444583cc8d85088",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634478",
+      "title": "Godzilla vs. Gigan",
+      "phase": "SHOWA",
+      "chronologicalOrder": 12,
+      "type": "MOVIE",
+      "year": 1972,
+      "poster": "12/12388889082a581246",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634436",
+      "title": "Godzilla vs. Megalon",
+      "phase": "SHOWA",
+      "chronologicalOrder": 13,
+      "type": "MOVIE",
+      "year": 1973,
+      "poster": "13/138838379cea96dda3",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634390",
+      "title": "Godzilla vs. Mechagodzilla",
+      "phase": "SHOWA",
+      "chronologicalOrder": 14,
+      "type": "MOVIE",
+      "year": 1974,
+      "poster": "11/11356340ec9aa6b7b5",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634420",
+      "title": "Terror of Mechagodzilla",
+      "phase": "SHOWA",
+      "chronologicalOrder": 15,
+      "type": "MOVIE",
+      "year": 1975,
+      "poster": "13/13888469ff6a649d19",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1633598",
+      "title": "The Return of Godzilla",
+      "phase": "HEISEI",
+      "chronologicalOrder": 16,
+      "type": "MOVIE",
+      "year": 1984,
+      "poster": "11/11729090a8acbb19c7",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "610818",
+      "title": "Godzilla vs. Biollante",
+      "phase": "HEISEI",
+      "chronologicalOrder": 17,
+      "type": "MOVIE",
+      "year": 1989,
+      "poster": "12/1248066103569447fe",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634396",
+      "title": "Godzilla vs. King Ghidorah",
+      "phase": "HEISEI",
+      "chronologicalOrder": 18,
+      "type": "MOVIE",
+      "year": 1991,
+      "poster": "12/12549815f85bc032b3",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634546",
+      "title": "Godzilla vs. Mothra",
+      "phase": "HEISEI",
+      "chronologicalOrder": 19,
+      "type": "MOVIE",
+      "year": 1992,
+      "poster": "11/113926748ca1d9e220",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634388",
+      "title": "Godzilla vs. Mechagodzilla II",
+      "phase": "HEISEI",
+      "chronologicalOrder": 20,
+      "type": "MOVIE",
+      "year": 1993,
+      "poster": "12/12549241227235cb3c",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634486",
+      "title": "Godzilla vs. SpaceGodzilla",
+      "phase": "HEISEI",
+      "chronologicalOrder": 21,
+      "type": "MOVIE",
+      "year": 1994,
+      "poster": "13/1323197547d15426cd",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634502",
+      "title": "Godzilla vs. Destoroyah",
+      "phase": "HEISEI",
+      "chronologicalOrder": 22,
+      "type": "MOVIE",
+      "year": 1995,
+      "poster": "13/1323533713db75611c",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634406",
+      "title": "Godzilla 2000: Millennium",
+      "phase": "MILLENNIUM",
+      "chronologicalOrder": 23,
+      "type": "MOVIE",
+      "year": 1999,
+      "poster": "19/194008097aa476dc64",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634442",
+      "title": "Godzilla vs. Megaguirus",
+      "phase": "MILLENNIUM",
+      "chronologicalOrder": 24,
+      "type": "MOVIE",
+      "year": 2000,
+      "poster": "14/147461890df0fe0f02",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634416",
+      "title": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+      "phase": "MILLENNIUM",
+      "chronologicalOrder": 25,
+      "type": "MOVIE",
+      "year": 2001,
+      "poster": "13/130040657d530c109b",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634432",
+      "title": "Godzilla Against Mechagodzilla",
+      "phase": "MILLENNIUM",
+      "chronologicalOrder": 26,
+      "type": "MOVIE",
+      "year": 2002,
+      "poster": "15/153278274400ae2569",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1634424",
+      "title": "Godzilla: Tokyo S.O.S.",
+      "phase": "MILLENNIUM",
+      "chronologicalOrder": 27,
+      "type": "MOVIE",
+      "year": 2003,
+      "poster": "13/1376440735b5fd5baf",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "600362",
+      "title": "Godzilla: Final Wars",
+      "phase": "MILLENNIUM",
+      "chronologicalOrder": 28,
+      "type": "MOVIE",
+      "year": 2004,
+      "poster": "11/110975902ada8aa77c",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "455868",
+      "title": "Shin Godzilla",
+      "phase": "REIWA",
+      "chronologicalOrder": 29,
+      "type": "MOVIE",
+      "year": 2016,
+      "poster": "56/5607324f6cdb314d7",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "605671",
+      "title": "Godzilla: Planet of the Monsters",
+      "phase": "REIWA",
+      "chronologicalOrder": 30,
+      "type": "ANIME",
+      "year": 2017,
+      "poster": "12/12939121d2255533d5",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "605671",
+      "title": "Godzilla: City on the Edge of Battle",
+      "phase": "REIWA",
+      "chronologicalOrder": 31,
+      "type": "ANIME",
+      "year": 2018,
+      "poster": "12/12939121d2255533d5",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "605671",
+      "title": "Godzilla: The Planet Eater",
+      "phase": "REIWA",
+      "chronologicalOrder": 32,
+      "type": "ANIME",
+      "year": 2018,
+      "poster": "12/12939121d2255533d5",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1449367",
+      "title": "Godzilla Singular Point",
+      "phase": "REIWA",
+      "chronologicalOrder": 33,
+      "type": "ANIME",
+      "year": 2021,
+      "poster": "17/17556271024ebec72d",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "1852917",
+      "title": "Godzilla Minus One",
+      "phase": "REIWA",
+      "chronologicalOrder": 34,
+      "type": "MOVIE",
+      "year": 2023,
+      "poster": "15/15598583cde8ad5eb5",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    },
+    {
+      "simklId": "2626113",
+      "title": "Godzilla Minus Zero",
+      "phase": "REIWA",
+      "chronologicalOrder": 35,
+      "type": "MOVIE",
+      "year": 2026,
+      "poster": "20/206561692132e42aa7",
+      "inPhaseRegistry": true,
+      "earthId": "GODZILLA"
+    }
+  ],
+  "multiverse": [
+    {
+      "simklId": "6478",
+      "title": "Godzilla",
+      "universeName": "Hanna-Barbera (1978)",
+      "earthId": "HANNA_BARBERA",
+      "releaseOrder": 1,
+      "type": "SHOW",
+      "year": 1978,
+      "poster": "18/18329775d16175bcb9"
+    },
+    {
+      "simklId": "472328",
+      "title": "Godzilla",
+      "universeName": "TriStar (1998)",
+      "earthId": "TRISTAR_1998",
+      "releaseOrder": 2,
+      "type": "MOVIE",
+      "year": 1998,
+      "poster": "11/111202783b2ff8e0fe"
+    },
+    {
+      "simklId": "5638",
+      "title": "Godzilla: The Series",
+      "universeName": "TriStar (1998)",
+      "earthId": "TRISTAR_1998",
+      "releaseOrder": 3,
+      "type": "SHOW",
+      "year": 1998,
+      "poster": "78/7830408d39c2e539"
+    },
+    {
+      "simklId": "2109294",
+      "title": "Chibi Godzilla Raids Again",
+      "universeName": "Chibi (2023)",
+      "earthId": "CHIBI",
+      "releaseOrder": 4,
+      "type": "ANIME",
+      "year": 2023,
+      "poster": "20/20616429ead5ef7349"
+    }
+  ]
+}
