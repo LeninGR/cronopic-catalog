@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T03:17:38.695Z",
+  "updatedAt": "2026-12-20T12:00:00.000Z",
   "phases": [
     {
       "id": "SHOWA",
@@ -359,6 +359,7 @@
       "type": "ANIME",
       "year": 2017,
       "poster": "12/12939121d2255533d5",
+      "posterUrl": "https://raw.githubusercontent.com/LeninGR/cronopic-catalog/main/posters/godzilla-planet-of-the-monsters.webp",
       "inPhaseRegistry": true,
       "earthId": "GODZILLA"
     },
@@ -370,6 +371,7 @@
       "type": "ANIME",
       "year": 2018,
       "poster": "12/12939121d2255533d5",
+      "posterUrl": "https://raw.githubusercontent.com/LeninGR/cronopic-catalog/main/posters/godzilla-city-on-the-edge-of-battle.webp",
       "inPhaseRegistry": true,
       "earthId": "GODZILLA"
     },
@@ -381,6 +383,7 @@
       "type": "ANIME",
       "year": 2018,
       "poster": "12/12939121d2255533d5",
+      "posterUrl": "https://raw.githubusercontent.com/LeninGR/cronopic-catalog/main/posters/godzilla-the-planet-eater.webp",
       "inPhaseRegistry": true,
       "earthId": "GODZILLA"
     },
