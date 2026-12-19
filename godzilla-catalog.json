@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:33:03.760Z",
+  "updatedAt": "2026-12-19T03:17:38.695Z",
   "phases": [
     {
       "id": "SHOWA",
       "label": {
-        "es": "Era Showa",
-        "en": "Showa Era"
+        "es": "Showa",
+        "en": "Showa"
       }
     },
     {
       "id": "HEISEI",
       "label": {
-        "es": "Era Heisei",
-        "en": "Heisei Era"
+        "es": "Heisei",
+        "en": "Heisei"
       }
     },
     {
       "id": "MILLENNIUM",
       "label": {
-        "es": "Era Millennium",
-        "en": "Millennium Era"
+        "es": "Millennium",
+        "en": "Millennium"
       }
     },
     {
       "id": "REIWA",
       "label": {
-        "es": "Era Reiwa",
-        "en": "Reiwa Era"
+        "es": "Reiwa",
+        "en": "Reiwa"
       }
     }
   ],
@@ -353,7 +353,7 @@
     },
     {
       "simklId": "605671",
-      "title": "Godzilla: Planet of the Monsters",
+      "title": "Godzilla: Planet of the Monsters (S1 Ep1)",
       "phase": "REIWA",
       "chronologicalOrder": 30,
       "type": "ANIME",
@@ -364,7 +364,7 @@
     },
     {
       "simklId": "605671",
-      "title": "Godzilla: City on the Edge of Battle",
+      "title": "Godzilla: City on the Edge of Battle (S1 Ep2)",
       "phase": "REIWA",
       "chronologicalOrder": 31,
       "type": "ANIME",
@@ -375,7 +375,7 @@
     },
     {
       "simklId": "605671",
-      "title": "Godzilla: The Planet Eater",
+      "title": "Godzilla: The Planet Eater (S1 Ep3)",
       "phase": "REIWA",
       "chronologicalOrder": 32,
       "type": "ANIME",
